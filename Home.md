@@ -17,3 +17,8 @@ Counter-clockwise each sensor/sector is numbered 0-4.
 To make a range measurement call:
 
 `http://192.168.0.197/?sector=0` sector is 0 thru 4.
+
+Graphical output using Processing:
+
+[Processing Output](https://www.instagram.com/p/BqDCsQfAtDJ/?utm_source=ig_web_copy_link)
+
