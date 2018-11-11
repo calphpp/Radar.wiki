@@ -10,7 +10,7 @@ run the server using python3:
 
 `sudo python3 radarServer.py`
 
-![](https://github.com/calphpp/Radar/blob/master/IMG_6891.jpg)
+[Instagram Picture](https://www.instagram.com/p/BqC5zxUAIau/?utm_source=ig_web_button_share_sheet)
 
 Counter-clockwise each sensor/sector is numbered 0-4.
 
